@@ -1,405 +1,265 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>DECEREON — future of intelligence</title>
-  <!-- Font & Icons -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
-  <style>
-    * {
-      margin: 0;
-      padding: 0;
-      box-sizing: border-box;
-    }
+<!-- ═══════════════════════════════════════════════════════════════════ -->
+<!--                    DECEREON — GITHUB PROFILE README                  -->
+<!-- ═══════════════════════════════════════════════════════════════════ -->
 
-    body {
-      background: #02030b;
-      background-image: radial-gradient(circle at 20% 10%, #0e1a2b 0%, #03050c 80%);
-      font-family: 'Inter', sans-serif;
-      color: #eef2ff;
-      line-height: 1.5;
-      -webkit-font-smoothing: antialiased;
-      overflow-x: hidden;
-    }
+<div align="center">
 
-    /* smooth scroll & selection */
-    html {
-      scroll-behavior: smooth;
-    }
-    ::selection {
-      background: #3b7bff;
-      color: #fff;
-    }
+<!-- Animated gradient banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1a2b,50:3b7bff,100:00d4ff&height=220&section=header&text=DECEREON&fontSize=90&fontColor=ffffff&fontAlignY=40&desc=Building%20the%20Future%20of%20Intelligence&descAlignY=62&descSize=20&animation=fadeIn" width="100%"/>
 
-    /* cosmic noise overlay */
-    body::before {
-      content: "";
-      position: fixed;
-      top: 0; left: 0; width: 100%; height: 100%;
-      background-image: url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIzMDAiIGhlaWdodD0iMzAwIj48ZmlsdGVyIGlkPSJmIj48ZmVUdXJidWxlbmNlIHR5cGU9ImZyYWN0YWxOb2lzZSIgYmFzZUZyZXF1ZW5jeT0iLjc1IiBudW1PY3RhdmVzPSIzIiAvPjwvZmlsdGVyPjxyZWN0IHdpZHRoPSIxMDAlIiBoZWlnaHQ9IjEwMCUiIGZpbHRlcj0idXJsKCNmKSIgb3BhY2l0eT0iMC4wNSIgLz48L3N2Zz4=');
-      opacity: 0.2;
-      pointer-events: none;
-      z-index: 1000;
-      mix-blend-mode: overlay;
-    }
+<!-- Typing animation -->
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=28&duration=3000&pause=1000&color=3B7BFF&center=true&vCenter=true&width=650&lines=Think+Beyond+%C2%B7+Build+Beyond+%C2%B7+Evolve+Beyond;AI+%7C+Software+%7C+Emerging+Tech;Innovate.+Build.+Evolve." alt="Typing SVG" />
+</a>
 
-    .container {
-      max-width: 1320px;
-      margin: 0 auto;
-      padding: 0 2rem;
-      position: relative;
-      z-index: 2;
-    }
+<br/>
 
-    /* -------------------- HERO / INTRO -------------------- */
-    .hero {
-      min-height: 100vh;
-      display: flex;
-      align-items: center;
-      position: relative;
-      overflow: hidden;
-      padding: 4rem 0;
-    }
+<!-- Social badges -->
+<a href="#"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
 
-    .hero::after {
-      content: "";
-      position: absolute;
-      top: -30%; left: -10%;
-      width: 70%; height: 140%;
-      background: radial-gradient(circle, rgba(59, 123, 255, 0.12) 0%, transparent 70%);
-      filter: blur(80px);
-      z-index: 0;
-      pointer-events: none;
-    }
+</div>
 
-    .hero-grid {
-      display: flex;
-      flex-direction: column;
-      gap: 2rem;
-      width: 100%;
-    }
+---
 
-    .hero-tagline {
-      font-size: 0.9rem;
-      letter-spacing: 8px;
-      text-transform: uppercase;
-      color: #7f95c0;
-      font-weight: 500;
-      margin-bottom: 0.5rem;
-      display: flex;
-      align-items: center;
-      gap: 12px;
-    }
+<div align="center">
 
-    .hero-tagline span {
-      display: inline-block;
-      width: 40px;
-      height: 1px;
-      background: linear-gradient(90deg, #3b7bff, transparent);
-    }
+## 🌌 About DECEREON
 
-    .hero h1 {
-      font-size: clamp(3.5rem, 10vw, 7rem);
-      font-weight: 800;
-      line-height: 1.1;
-      letter-spacing: -0.03em;
-      background: linear-gradient(135deg, #ffffff 0%, #b0c8ff 40%, #3b7bff 80%);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-      margin: 0.5rem 0 1.5rem;
-      text-shadow: 0 0 30px rgba(59, 123, 255, 0.4);
-    }
+</div>
 
-    .hero p {
-      font-size: 1.3rem;
-      max-width: 700px;
-      color: #a8bbdd;
-      font-weight: 300;
-      margin-bottom: 2rem;
-      line-height: 1.6;
-    }
+> **Welcome to DECEREON** — a technology-driven brand focused on exploring the future of **artificial intelligence**, **software**, and **next-generation innovation**.
 
-    .hero-cta {
-      display: flex;
-      gap: 1.5rem;
-      flex-wrap: wrap;
-    }
+We believe technology is more than a tool.  
+It is the **foundation of tomorrow's possibilities**.
 
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 0.9rem 2.2rem;
-      border-radius: 50px;
-      font-weight: 600;
-      font-size: 1rem;
-      text-decoration: none;
-      transition: all 0.3s ease;
-      letter-spacing: 0.2px;
-      border: 1px solid transparent;
-      backdrop-filter: blur(8px);
-    }
+Our ambition is to explore new ideas, develop intelligent solutions, and contribute to technologies that can **positively transform the world**.
 
-    .btn-primary {
-      background: rgba(59, 123, 255, 0.2);
-      border-color: #3b7bff;
-      color: #ffffff;
-      box-shadow: 0 0 20px rgba(59, 123, 255, 0.2);
-    }
+---
 
-    .btn-primary:hover {
-      background: #3b7bff;
-      box-shadow: 0 0 35px #3b7bff;
-      transform: translateY(-3px);
-      border-color: transparent;
-    }
+<div align="center">
 
-    .btn-outline {
-      border-color: #2a3a5e;
-      color: #cbd5f0;
-    }
+## 🎯 Our Focus
 
-    .btn-outline:hover {
-      border-color: #7f95c0;
-      background: rgba(255, 255, 255, 0.03);
-      transform: translateY(-3px);
-    }
+</div>
 
-    /* -------------------- FLOATING ORBS / STARS (decor) -------------------- */
-    .glow-orb {
-      position: absolute;
-      width: 500px;
-      height: 500px;
-      border-radius: 50%;
-      background: radial-gradient(circle, rgba(59, 123, 255, 0.2) 0%, transparent 70%);
-      filter: blur(70px);
-      z-index: 0;
-      pointer-events: none;
-    }
+<table align="center">
+<tr>
+<td align="center" width="33%">
 
-    /* -------------------- SECTION STYLES -------------------- */
-    section {
-      padding: 6rem 0;
-      position: relative;
-      z-index: 2;
-    }
+### 🧠 Artificial Intelligence
+Intelligent systems and AI-powered solutions
 
-    .section-header {
-      margin-bottom: 3.5rem;
-    }
+</td>
+<td align="center" width="33%">
 
-    .section-label {
-      display: inline-block;
-      font-size: 0.8rem;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: #3b7bff;
-      font-weight: 600;
-      margin-bottom: 0.75rem;
-      background: rgba(59, 123, 255, 0.1);
-      padding: 0.3rem 1rem;
-      border-radius: 30px;
-      border: 1px solid rgba(59, 123, 255, 0.2);
-    }
+### 💻 Software Engineering
+Modern, scalable software
 
-    h2 {
-      font-size: 2.8rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
-      margin-bottom: 1rem;
-      background: linear-gradient(135deg, #fff, #a8bbdd);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
+</td>
+<td align="center" width="33%">
 
-    .subhead {
-      color: #8899bb;
-      font-size: 1.2rem;
-      font-weight: 300;
-      max-width: 700px;
-    }
+### 🚀 Emerging Technologies
+The technologies shaping tomorrow
 
-    /* -------------------- FOCUS CARDS -------------------- */
-    .focus-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 1.8rem;
-      margin-top: 2rem;
-    }
+</td>
+</tr>
+<tr>
+<td align="center" width="33%">
 
-    .focus-card {
-      background: rgba(12, 20, 35, 0.6);
-      backdrop-filter: blur(12px);
-      border: 1px solid rgba(59, 123, 255, 0.15);
-      border-radius: 28px;
-      padding: 2rem 1.8rem;
-      transition: all 0.35s cubic-bezier(0.2, 0.8, 0.2, 1);
-      box-shadow: 0 15px 30px -10px rgba(0, 0, 0, 0.7);
-      position: relative;
-      overflow: hidden;
-    }
+### 💡 Digital Innovation
+New possibilities through technology
 
-    .focus-card::before {
-      content: "";
-      position: absolute;
-      top: 0; left: 0; width: 100%; height: 3px;
-      background: linear-gradient(90deg, transparent, #3b7bff, transparent);
-      opacity: 0;
-      transition: opacity 0.4s;
-    }
+</td>
+<td align="center" width="33%">
 
-    .focus-card:hover {
-      transform: translateY(-8px);
-      border-color: rgba(59, 123, 255, 0.6);
-      box-shadow: 0 25px 40px -12px #0a1a3a;
-      background: rgba(18, 28, 48, 0.8);
-    }
+### 🔬 Research & Development
+Learning, experimenting, and advancing ideas
 
-    .focus-card:hover::before {
-      opacity: 1;
-    }
+</td>
+<td align="center" width="33%">
 
-    .card-icon {
-      font-size: 2.5rem;
-      color: #3b7bff;
-      margin-bottom: 1.2rem;
-      background: rgba(59, 123, 255, 0.1);
-      width: 60px;
-      height: 60px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      border-radius: 18px;
-      border: 1px solid rgba(59, 123, 255, 0.2);
-      transition: all 0.3s;
-    }
+### 🌐 Open Source
+Collaboration and knowledge sharing
 
-    .focus-card:hover .card-icon {
-      background: #3b7bff;
-      color: #000;
-      border-color: #3b7bff;
-      box-shadow: 0 0 25px #3b7bff80;
-      transform: scale(1.05);
-    }
+</td>
+</tr>
+</table>
 
-    .focus-card h3 {
-      font-size: 1.5rem;
-      font-weight: 600;
-      margin-bottom: 0.5rem;
-      color: #ffffff;
-    }
+---
 
-    .focus-card p {
-      color: #9aacd0;
-      font-weight: 300;
-      font-size: 0.95rem;
-      line-height: 1.6;
-    }
+<div align="center">
 
-    /* -------------------- VISION / MISSION -------------------- */
-    .vm-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 2.5rem;
-      margin-top: 2rem;
-    }
+## 🔭 Vision &nbsp;·&nbsp; 🎯 Mission
 
-    .vm-card {
-      background: rgba(10, 18, 30, 0.5);
-      backdrop-filter: blur(12px);
-      border-radius: 32px;
-      padding: 2.5rem;
-      border: 1px solid rgba(59, 123, 255, 0.12);
-      box-shadow: 0 10px 25px -15px #000;
-      transition: all 0.3s;
-    }
+</div>
 
-    .vm-card:hover {
-      border-color: rgba(59, 123, 255, 0.4);
-      background: rgba(16, 26, 45, 0.7);
-    }
+<table align="center">
+<tr>
+<td align="center" width="50%">
 
-    .vm-icon {
-      font-size: 2.2rem;
-      color: #3b7bff;
-      margin-bottom: 1.5rem;
-      opacity: 0.9;
-    }
+### 🔭 Our Vision
 
-    .vm-card h3 {
-      font-size: 1.8rem;
-      font-weight: 700;
-      margin-bottom: 1rem;
-      letter-spacing: -0.01em;
-      color: #fff;
-    }
+To contribute to a future where **intelligent technology** expands human capabilities, connects industries, and creates endless possibilities.
 
-    .vm-card p {
-      color: #b8c7e3;
-      font-size: 1.1rem;
-      line-height: 1.7;
-      font-weight: 300;
-    }
+</td>
+<td align="center" width="50%">
 
-    /* -------------------- PHILOSOPHY / 01 02 03 -------------------- */
-    .philosophy-motto {
-      font-size: 2.5rem;
-      font-weight: 700;
-      letter-spacing: -0.01em;
-      line-height: 1.3;
-      margin: 1rem 0 2rem;
-      background: linear-gradient(135deg, #fff, #7f95c0);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent;
-    }
+### 🎯 Our Mission
 
-    .philosophy-motto span {
-      display: inline-block;
-      margin: 0 0.2rem;
-    }
+To explore, develop, and advance **innovative technologies** that solve meaningful real-world challenges.
 
-    .steps-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 2rem;
-      margin-top: 2rem;
-    }
+</td>
+</tr>
+</table>
 
-    .step-item {
-      background: rgba(12, 20, 35, 0.6);
-      backdrop-filter: blur(12px);
-      border-radius: 28px;
-      padding: 2rem 2rem 2rem 2.2rem;
-      border: 1px solid rgba(59, 123, 255, 0.15);
-      transition: all 0.3s;
-      position: relative;
-      box-shadow: 0 10px 20px -12px #000;
-    }
+---
 
-    .step-item:hover {
-      border-color: #3b7bff;
-      transform: scale(1.02);
-      background: rgba(20, 32, 55, 0.8);
-    }
+<div align="center">
 
-    .step-number {
-      font-size: 3.5rem;
-      font-weight: 800;
-      color: rgba(59, 123, 255, 0.2);
-      line-height: 1;
-      margin-bottom: 1rem;
-      transition: color 0.3s;
-    }
+## ✦ Our Philosophy
 
-    .step-item:hover .step-number {
+### `Think Beyond · Build Beyond · Evolve Beyond`
+
+*Meaningful innovation begins with curiosity, grows through experimentation, and becomes reality through execution.*
+
+</div>
+
+<table align="center">
+<tr>
+<td align="center" width="33%">
+
+### `01`
+## 💭 Curiosity
+
+Ask better questions  
+and explore new ideas.
+
+</td>
+<td align="center" width="33%">
+
+### `02`
+## 🧪 Experimentation
+
+Learn by building,  
+testing, and improving.
+
+</td>
+<td align="center" width="33%">
+
+### `03`
+## ⚡ Execution
+
+Turn ideas into  
+real, useful technology.
+
+</td>
+</tr>
+</table>
+
+---
+
+<div align="center">
+
+## 🛠️ Tech Stack & Tools
+
+</div>
+
+<div align="center">
+
+### Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
+![Rust](https://img.shields.io/badge/Rust-000000?style=for-the-badge&logo=rust&logoColor=white)
+
+### AI / ML
+![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+
+### Web & Cloud
+![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+</div>
+
+---
+
+<div align="center">
+
+## 📊 GitHub Stats
+
+<br/>
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&hide_border=false&include_all_commits=true&count_private=true" />
+
+<img height="170em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44&hide_border=false&langs_count=8" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=3b7bff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=a8bbdd" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 🏆 GitHub Trophies
+
+<img src="https://github-profile-trophy.vercel.app/?username=YOUR_USERNAME&theme=tokyonight&no-frame=true&no-bg=true&column=7&margin-w=8&margin-h=8" />
+
+</div>
+
+---
+
+<div align="center">
+
+## 📈 Contribution Graph
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR_USERNAME&bg_color=0e1a2b&color=3b7bff&line=00d4ff&point=ffffff&area=true&hide_border=true" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🐍 Contribution Snake
+
+<img src="https://raw.githubusercontent.com/YOUR_USERNAME/YOUR_USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+
+</div>
+
+---
+
+<div align="center">
+
+## 🌟 Connect With DECEREON
+
+<br/>
+
+<a href="#"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="#"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" /></a>
+<a href="mailto:hello@decereon.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0e1a2b,50:3b7bff,100:00d4ff&height=150&section=footer&text=Innovate%20%C2%B7%20Build%20%C2%B7%20Evolve&fontSize=30&fontColor=ffffff&fontAlignY=75&animation=fadeIn" width="100%"/>
+
+### 💫 **DECEREON** — *Building the Future of Intelligence*
+
+</div>ver .step-number {
       color: #3b7bff;
     }
 

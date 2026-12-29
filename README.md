@@ -61,6 +61,22 @@
 
 ## 🌌 About DECEREON
 
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/about-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/about-light.svg" />
+  <img src="./assets/about-dark.svg" width="100%" alt="DECEREON neural network — AI, Software, Innovation" />
+</picture>
+</div>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=1D4ED8&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." alt="We explore AI. We build software. We advance innovation." />
+  </picture>
+</p>
+
 Welcome to **DECEREON** — a technology-driven brand exploring **AI**, **software**, and **next-generation innovation**.
 
 Technology is more than a tool — it's the foundation of tomorrow's possibilities.
@@ -69,6 +85,26 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 
 > **Think Beyond. Build Beyond. Evolve Beyond.**
 > Every DECEREON project starts with one question — *what becomes possible if we refuse to accept today's limits?*
+
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <img src="./assets/icon-ai.svg" width="52" height="52" alt="AI" /><br />
+      <strong>Explore</strong><br />
+      <sub>Artificial intelligence &amp; intelligent systems</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="./assets/icon-software.svg" width="52" height="52" alt="Software" /><br />
+      <strong>Build</strong><br />
+      <sub>Modern software &amp; scalable platforms</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <img src="./assets/icon-innovation.svg" width="52" height="52" alt="Innovation" /><br />
+      <strong>Evolve</strong><br />
+      <sub>Next-generation ideas &amp; innovation</sub>
+    </td>
+  </tr>
+</table>
 
 ```yaml
 brand:   DECEREON

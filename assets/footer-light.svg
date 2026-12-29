@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="300" viewBox="0 0 1000 300" role="img" aria-label="DECEREON — Innovate. Build. Evolve.">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#0891b2"/>
+      <stop offset="0.55" stop-color="#0284c7"/>
+      <stop offset="1" stop-color="#7c3aed"/>
+    </linearGradient>
+  </defs>
+
+  <g transform="translate(449.6 23.6) scale(0.42)">
+    <polygon points="120,16 210,68 210,172 120,224 30,172 30,68" fill="none" stroke="url(#g)" stroke-width="7" stroke-linejoin="round"/>
+    <path d="M88 66 V174 H124 C160 174 184 151 184 120 C184 89 160 66 124 66 Z" fill="none" stroke="url(#g)" stroke-width="17" stroke-linejoin="round"/>
+    <circle cx="120" cy="120" r="11" fill="#22d3ee"/>
+    <circle cx="120" cy="16" r="8" fill="#22d3ee"/>
+    <circle cx="210" cy="172" r="8" fill="#38bdf8"/>
+    <circle cx="30" cy="172" r="8" fill="#8b5cf6"/>
+  </g>
+  <g text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
+    <text x="506" y="190" font-size="48" font-weight="800" letter-spacing="12" fill="#0b1b33">DECEREON</text>
+    <text x="500" y="234" font-size="28" font-weight="650" fill="url(#g)">Innovate · Build · Evolve</text>
+    <text x="500" y="272" font-size="21" fill="#64748b">Exploring possibilities. Engineering tomorrow.</text>
+  </g>
+</svg>

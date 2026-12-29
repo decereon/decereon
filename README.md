@@ -280,19 +280,14 @@ experimentation, and becomes reality through execution.
 
 ## 📊 GitHub Analytics
 
-<p align="center"><strong>📈 Overview &amp; Top Languages</strong></p>
+<p align="center"><strong>📈 Overview &amp; Focus Languages</strong></p>
 
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=ffffff&title_color=1d4ed8&icon_color=0284c7&text_color=334155&border_color=dbeafe&include_all_commits=true&count_private=true" />
-  <img src="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" alt="DECEREON GitHub stats" height="165" />
-</picture>
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44&langs_count=8" />
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=ffffff&title_color=1d4ed8&text_color=334155&border_color=dbeafe&langs_count=8" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44&langs_count=8" alt="Top languages" height="165" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
+  <img src="./assets/overview-dark.svg" width="100%" alt="DECEREON GitHub overview" />
 </picture>
 
 <br />

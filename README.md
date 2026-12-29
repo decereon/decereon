@@ -3,14 +3,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg" />
-  <img src="./assets/logo-dark.svg" width="190" height="190" alt="DECEREON Logo" />
+  <img src="./assets/logo-dark.svg" width="130" height="130" alt="DECEREON Logo" />
 </picture>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg" />
-    <img src="./assets/wordmark-dark.svg" width="100%" alt="DECEREON" />
+    <img src="./assets/wordmark-dark.svg" width="520" alt="DECEREON" />
   </picture>
 </div>
 
@@ -18,23 +18,23 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tagline-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/tagline-light.svg" />
-    <img src="./assets/tagline-dark.svg" width="100%" alt="Building the Future of Intelligence — AI, Software, Innovation" />
+    <img src="./assets/tagline-dark.svg" width="560" alt="Building the Future of Intelligence — AI, Software, Innovation" />
   </picture>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=for-the-badge&labelColor=0e1a2b" alt="Status: Building the Future" />
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20SOFTWARE-00d4ff?style=for-the-badge&labelColor=0e1a2b" alt="Focus: AI and Software" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=flat-square&labelColor=0e1a2b" alt="Status: Building the Future" />
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20SOFTWARE-00d4ff?style=flat-square&labelColor=0e1a2b" alt="Focus: AI and Software" />
 </p>
 
-<h3 align="center">
+<p align="center">
   <a href="#-about-decereon"><strong>About</strong></a> &nbsp;·&nbsp;
   <a href="#-our-focus"><strong>Focus</strong></a> &nbsp;·&nbsp;
   <a href="#-vision--mission"><strong>Vision</strong></a> &nbsp;·&nbsp;
   <a href="#-tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
   <a href="#-github-analytics"><strong>Analytics</strong></a> &nbsp;·&nbsp;
   <a href="#-connect-with-decereon"><strong>Connect</strong></a>
-</h3>
+</p>
 
 </div>
 
@@ -60,7 +60,7 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=1D4ED8&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." width="100%" alt="We explore AI. We build software. We advance innovation." />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." alt="We explore AI. We build software. We advance innovation." />
   </picture>
 </p>
 
@@ -184,7 +184,7 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" />
   <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=1D4ED8&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" width="100%" alt="Think Beyond · Build Beyond · Evolve Beyond" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" alt="Think Beyond · Build Beyond · Evolve Beyond" />
 </picture>
 
 Meaningful innovation begins with curiosity, grows through  
@@ -237,7 +237,7 @@ experimentation, and becomes reality through execution.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=00D4FF&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=1D4ED8&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=00D4FF&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" width="100%" alt="Core technologies" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=00D4FF&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" alt="Core technologies" />
   </picture>
 </p>
 
@@ -340,7 +340,7 @@ experimentation, and becomes reality through execution.
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." />
     <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=1D4ED8&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." width="100%" alt="Let's build the future" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." alt="Let's build the future" />
   </picture>
 </p>
 

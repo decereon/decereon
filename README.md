@@ -1,19 +1,23 @@
 <div align="center">
 
-<img src="./assets/logo.svg" alt="DECEREON logo" width="130" />
+<img src="./assets/logo.svg" width="100" height="100" alt="DECEREON Logo" />
 
-<br />
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=900&size=70&duration=4000&pause=1000&color=3B7BFF&center=true&vCenter=true&width=600&height=90&lines=DECEREON" alt="DECEREON" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=22&duration=3500&pause=800&color=00D4FF&center=true&vCenter=true&width=600&height=44&lines=Building+the+Future+of+Intelligence" alt="Building the Future of Intelligence" width="100%" />
-
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=24&duration=2600&pause=900&color=3B7BFF&center=true&vCenter=true&width=600&height=44&lines=Think+Beyond+%C2%B7+Build+Beyond+%C2%B7+Evolve+Beyond;AI+%7C+Software+%7C+Emerging+Tech;Innovate.+Build.+Evolve." alt="Think Beyond · Build Beyond · Evolve Beyond" width="100%" />
+<h1 align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=900&size=42&duration=3000&pause=2000&color=3B7BFF&center=true&vCenter=true&width=320&height=55&lines=DECEREON" alt="DECEREON" />
+</h1>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=for-the-badge&labelColor=0e1a2b" alt="Status: Building the Future" />
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20SOFTWARE%20%7C%20INNOVATION-00d4ff?style=for-the-badge&labelColor=0e1a2b" alt="Focus: AI, Software, Innovation" />
-  <img src="https://img.shields.io/badge/LICENSE-OPEN%20SOURCE-0e1a2b?style=for-the-badge&labelColor=050a13" alt="License: Open Source" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" alt="Tagline" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=16&duration=2600&pause=900&color=3B7BFF&center=true&vCenter=true&width=320&height=32&lines=Think+Beyond+%C2%B7+Build+Beyond;Evolve+Beyond;Innovate.+Build.+Evolve." alt="Think Beyond · Build Beyond · Evolve Beyond" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=flat-square&labelColor=0e1a2b" alt="Status: Building the Future" />
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20SOFTWARE-00d4ff?style=flat-square&labelColor=0e1a2b" alt="Focus: AI and Software" />
+  <img src="https://img.shields.io/badge/LICENSE-OPEN%20SOURCE-0e1a2b?style=flat-square&labelColor=050a13" alt="License: Open Source" />
 </p>
 
 </div>
@@ -26,11 +30,7 @@ Welcome to **DECEREON** — a technology-driven brand exploring **AI**, **softwa
 
 Technology is more than a tool — it's the foundation of tomorrow's possibilities.
 
-We believe meaningful progress comes from challenging limitations, questioning established ideas, and transforming possibilities into practical innovation.
-
 Our ambition is to contribute to a future where intelligent technology empowers people, transforms industries, and expands the boundaries of human potential.
-
-*Driven by curiosity. Guided by innovation. Inspired by what lies ahead.*
 
 ```yaml
 brand:   DECEREON
@@ -39,8 +39,6 @@ mission: Building the Future
 vision:  Beyond the Limits
          of Intelligence
 focus:   [AI, Software, Innovation]
-values:  [Curiosity, Experimentation,
-          Execution]
 motto:   Innovate · Build · Evolve
 ```
 
@@ -48,41 +46,55 @@ motto:   Innovate · Build · Evolve
 
 ## 🎯 Our Focus
 
-### 🧠 Artificial Intelligence
-
-Intelligent systems and AI-powered solutions.
-
-### 💻 Software Engineering
-
-Modern, scalable software.
-
-### 🚀 Emerging Technologies
-
-Technologies shaping tomorrow.
-
-### 💡 Digital Innovation
-
-New possibilities through technology.
-
-### 🔬 Research & Development
-
-Learning, experimenting, advancing ideas.
-
-### 🌐 Open Source
-
-Collaboration and knowledge sharing.
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🧠 AI</h3>
+      <p>Intelligent systems &amp; AI solutions</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>💻 Software</h3>
+      <p>Modern, scalable architecture</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🚀 Emerging Tech</h3>
+      <p>Technologies shaping tomorrow</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>💡 Innovation</h3>
+      <p>New possibilities through tech</p>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <h3>🔬 R&amp;D</h3>
+      <p>Learning &amp; advancing ideas</p>
+    </td>
+    <td align="center" width="50%">
+      <h3>🌐 Open Source</h3>
+      <p>Collaboration &amp; sharing</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
 ## 🔭 Vision · 🎯 Mission
 
-### 🔭 Our Vision
-
-To contribute to a future where intelligent technology expands human capabilities, connects industries, and creates endless possibilities.
-
-### 🎯 Our Mission
-
-To explore, develop, and advance innovative technologies that solve meaningful real-world challenges.
+<table>
+  <tr>
+    <td align="center" width="50%" valign="top">
+      <h3>🔭 Our Vision</h3>
+      <p>Intelligent technology that expands human capabilities and creates endless possibilities.</p>
+    </td>
+    <td align="center" width="50%" valign="top">
+      <h3>🎯 Our Mission</h3>
+      <p>Innovative technologies that solve meaningful real-world challenges.</p>
+    </td>
+  </tr>
+</table>
 
 ---
 
@@ -113,32 +125,32 @@ Turn ideas into real, useful technology.
 <p align="center"><strong>Languages</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0e1a2b?style=for-the-badge&logo=python&logoColor=3b7bff" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-0e1a2b?style=for-the-badge&logo=javascript&logoColor=3b7bff" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-0e1a2b?style=for-the-badge&logo=typescript&logoColor=3b7bff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0e1a2b?style=for-the-badge&logo=cplusplus&logoColor=3b7bff" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust-0e1a2b?style=for-the-badge&logo=rust&logoColor=3b7bff" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-0e1a2b?style=for-the-badge&logo=go&logoColor=3b7bff" alt="Go" />
+  <img src="https://img.shields.io/badge/Python-0e1a2b?style=flat-square&logo=python&logoColor=3b7bff" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0e1a2b?style=flat-square&logo=javascript&logoColor=3b7bff" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-0e1a2b?style=flat-square&logo=typescript&logoColor=3b7bff" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0e1a2b?style=flat-square&logo=cplusplus&logoColor=3b7bff" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-0e1a2b?style=flat-square&logo=rust&logoColor=3b7bff" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-0e1a2b?style=flat-square&logo=go&logoColor=3b7bff" alt="Go" />
 </p>
 
 <p align="center"><strong>AI / ML</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-0e1a2b?style=for-the-badge&logo=tensorflow&logoColor=3b7bff" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-0e1a2b?style=for-the-badge&logo=pytorch&logoColor=3b7bff" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenAI-0e1a2b?style=for-the-badge&logo=openai&logoColor=3b7bff" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/HuggingFace-0e1a2b?style=for-the-badge&logo=huggingface&logoColor=3b7bff" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/TensorFlow-0e1a2b?style=flat-square&logo=tensorflow&logoColor=3b7bff" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-0e1a2b?style=flat-square&logo=pytorch&logoColor=3b7bff" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenAI-0e1a2b?style=flat-square&logo=openai&logoColor=3b7bff" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/HuggingFace-0e1a2b?style=flat-square&logo=huggingface&logoColor=3b7bff" alt="HuggingFace" />
 </p>
 
 <p align="center"><strong>Web &amp; Cloud</strong></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-0e1a2b?style=for-the-badge&logo=react&logoColor=3b7bff" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-0e1a2b?style=for-the-badge&logo=nextdotjs&logoColor=3b7bff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-0e1a2b?style=for-the-badge&logo=nodedotjs&logoColor=3b7bff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Docker-0e1a2b?style=for-the-badge&logo=docker&logoColor=3b7bff" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-0e1a2b?style=for-the-badge&logo=amazonwebservices&logoColor=3b7bff" alt="AWS" />
-  <img src="https://img.shields.io/badge/Kubernetes-0e1a2b?style=for-the-badge&logo=kubernetes&logoColor=3b7bff" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/React-0e1a2b?style=flat-square&logo=react&logoColor=3b7bff" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0e1a2b?style=flat-square&logo=nextdotjs&logoColor=3b7bff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-0e1a2b?style=flat-square&logo=nodedotjs&logoColor=3b7bff" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Docker-0e1a2b?style=flat-square&logo=docker&logoColor=3b7bff" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-0e1a2b?style=flat-square&logo=amazonwebservices&logoColor=3b7bff" alt="AWS" />
+  <img src="https://img.shields.io/badge/Kubernetes-0e1a2b?style=flat-square&logo=kubernetes&logoColor=3b7bff" alt="Kubernetes" />
 </p>
 
 ---
@@ -147,11 +159,12 @@ Turn ideas into real, useful technology.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&theme=tokyonight&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" alt="DECEREON GitHub stats" width="420" />
+<img src="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" alt="DECEREON GitHub stats" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44&langs_count=8" alt="Top languages" height="165" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&theme=tokyonight&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44" alt="Top languages" width="420" />
+<br />
 
-<img src="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&ring=3b7bff&fire=00d4ff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" alt="GitHub streak" width="420" />
+<img src="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" alt="GitHub streak" />
 
 </div>
 
@@ -173,30 +186,19 @@ Turn ideas into real, useful technology.
 
 <p align="center">
   <a href="https://github.com/decereon">
-    <img src="https://img.shields.io/badge/GitHub-decereon-0e1a2b?style=for-the-badge&logo=github&logoColor=3b7bff&labelColor=050a13" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-decereon-0e1a2b?style=flat-square&logo=github&logoColor=3b7bff&labelColor=050a13" alt="GitHub" />
   </a>
   <a href="mailto:decereon@gmail.com">
-    <img src="https://img.shields.io/badge/Email-decereon%40gmail.com-0e1a2b?style=for-the-badge&logo=gmail&logoColor=3b7bff&labelColor=050a13" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-decereon%40gmail.com-0e1a2b?style=flat-square&logo=gmail&logoColor=3b7bff&labelColor=050a13" alt="Email" />
   </a>
 </p>
 
-<br />
+</div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/decereon/decereon/main/assets/footer-dark.svg" />
-  <img src="https://raw.githubusercontent.com/decereon/decereon/main/assets/footer-light.svg" alt="DECEREON — Innovate. Build. Evolve." width="100%" />
-</picture>
+---
+
+<div align="center">
 
 💫 **DECEREON — Building the Future of Intelligence**
 
 </div>
-
-<!--
-  DECEREON profile notes
-  - Unreliable external banner, trophy and snake services were removed.
-  - Layout is single-column and fluid on purpose. GitHub HTML tables do
-    not reflow to 2-per-row on mobile; they squeeze into narrow columns.
-  - Theme-aware picture sources use absolute raw URLs because GitHub
-    does not reliably rewrite relative srcset paths on profile pages.
-  - Add Twitter / LinkedIn badges only with the real DECEREON handles.
--->

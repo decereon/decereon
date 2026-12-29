@@ -1,9 +1,5 @@
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
-  <img src="./assets/hero-dark.svg" width="100%" alt="DECEREON — Building the Future of Intelligence" />
-</picture>
+<img src="./assets/hero.svg" width="100%" alt="DECEREON — Building the Future of Intelligence" />
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=flat-square&labelColor=0e1a2b" alt="Status: Building the Future" />

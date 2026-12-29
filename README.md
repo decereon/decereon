@@ -1,13 +1,21 @@
 <div align="center">
 
-<img src="./assets/logo.svg" width="110" height="110" alt="DECEREON Logo" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg" />
+  <img src="./assets/logo-dark.svg" width="120" height="120" alt="DECEREON Logo" />
+</picture>
 
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=900&size=42&duration=3000&pause=2000&color=3B7BFF&center=true&vCenter=true&width=320&height=55&lines=DECEREON" alt="DECEREON" />
 </h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" alt="Tagline" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=14&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" alt="Tagline" />
+  </picture>
 </p>
 
 <p align="center">
@@ -159,12 +167,24 @@ Turn ideas into real, useful technology.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" alt="DECEREON GitHub stats" height="165" />
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44&langs_count=8" alt="Top languages" height="165" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=ffffff&title_color=1d4ed8&icon_color=0284c7&text_color=334155&border_color=dbeafe&include_all_commits=true&count_private=true" />
+  <img src="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" alt="DECEREON GitHub stats" height="165" />
+</picture>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44&langs_count=8" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=ffffff&title_color=1d4ed8&text_color=334155&border_color=dbeafe&langs_count=8" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=decereon&layout=compact&bg_color=0e1a2b&title_color=3b7bff&text_color=cbd5f0&border_color=1e2a44&langs_count=8" alt="Top languages" height="165" />
+</picture>
 
 <br />
 
-<img src="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" alt="GitHub streak" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" />
+  <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=decereon&background=ffffff&border=dbeafe&stroke=1d4ed8&ring=0284c7&fire=0284c7&currStreakNum=0e1a2b&sideNums=0e1a2b&currStreakLabel=1d4ed8&sideLabels=334155&dates=64748b" />
+  <img src="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" alt="GitHub streak" />
+</picture>
 
 </div>
 
@@ -174,7 +194,11 @@ Turn ideas into real, useful technology.
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=0e1a2b&color=3b7bff&line=00d4ff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=0e1a2b&color=3b7bff&line=00d4ff&point=ffffff&area=true&hide_border=true" />
+  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=ffffff&color=1d4ed8&line=0284c7&point=0e1a2b&area=true&hide_border=true" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=0e1a2b&color=3b7bff&line=00d4ff&point=ffffff&area=true&hide_border=true" alt="Contribution activity graph" width="100%" />
+</picture>
 
 </div>
 

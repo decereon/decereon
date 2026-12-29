@@ -23,13 +23,8 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=16&duration=2600&pause=900&color=3B7BFF&center=true&vCenter=true&width=320&height=32&lines=Think+Beyond+%C2%B7+Build+Beyond;Evolve+Beyond;Innovate.+Build.+Evolve." alt="Think Beyond · Build Beyond · Evolve Beyond" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=flat-square&labelColor=0e1a2b" alt="Status: Building the Future" />
   <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20SOFTWARE-00d4ff?style=flat-square&labelColor=0e1a2b" alt="Focus: AI and Software" />
-  <img src="https://img.shields.io/badge/LICENSE-OPEN%20SOURCE-0e1a2b?style=flat-square&labelColor=050a13" alt="License: Open Source" />
 </p>
 
 <p align="center">
@@ -105,16 +100,6 @@ Our ambition is to contribute to a future where intelligent technology empowers 
     </td>
   </tr>
 </table>
-
-```yaml
-brand:   DECEREON
-mission: Building the Future
-         of Intelligence
-vision:  Beyond the Limits
-         of Intelligence
-focus:   [AI, Software, Innovation]
-motto:   Innovate · Build · Evolve
-```
 
 <div align="center">
 <picture>
@@ -294,21 +279,6 @@ experimentation, and becomes reality through execution.
 </div>
 
 ## 📊 GitHub Analytics
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg" />
-  <img src="./assets/analytics-dark.svg" width="100%" alt="DECEREON live analytics" />
-</picture>
-</div>
-
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=decereon&label=PROFILE%20VIEWS&color=3b7bff&style=for-the-badge" alt="Profile views" />
-  <img src="https://img.shields.io/badge/LIVE%20STATS-UPDATED%20AUTOMATICALLY-00d4ff?style=for-the-badge&labelColor=0e1a2b" alt="Live stats updated automatically" />
-</p>
-
-<p align="center"><sub>Real numbers, straight from GitHub — no fake stats, ever.</sub></p>
 
 <p align="center"><strong>📈 Overview &amp; Top Languages</strong></p>
 

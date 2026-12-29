@@ -41,6 +41,14 @@
 
 <div align="center">
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
+  <img src="./assets/wave-dark.svg" width="100%" height="90" alt="DECEREON animated wave" />
+</picture>
+</div>
+
+<div align="center">
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
   <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
@@ -81,31 +89,31 @@ motto:   Innovate · Build · Evolve
 <table>
   <tr>
     <td align="center" width="50%">
-      <h3>🧠 AI</h3>
+      <img src="./assets/icon-ai.svg" width="56" height="56" alt="AI" /><h3>AI</h3>
       <p>Intelligent systems &amp; AI solutions<br /><sub>Machine Learning · LLMs · AI Agents</sub></p>
     </td>
     <td align="center" width="50%">
-      <h3>💻 Software</h3>
+      <img src="./assets/icon-software.svg" width="56" height="56" alt="Software" /><h3>Software</h3>
       <p>Modern, scalable architecture<br /><sub>Web · APIs · Cloud Systems</sub></p>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <h3>🚀 Emerging Tech</h3>
+      <img src="./assets/icon-emerging.svg" width="56" height="56" alt="Emerging Tech" /><h3>Emerging Tech</h3>
       <p>Technologies shaping tomorrow<br /><sub>Automation · Robotics · Edge AI</sub></p>
     </td>
     <td align="center" width="50%">
-      <h3>💡 Innovation</h3>
+      <img src="./assets/icon-innovation.svg" width="56" height="56" alt="Innovation" /><h3>Innovation</h3>
       <p>New possibilities through tech<br /><sub>Products · Platforms · Experiences</sub></p>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <h3>🔬 R&amp;D</h3>
+      <img src="./assets/icon-rnd.svg" width="56" height="56" alt="R&D" /><h3>R&amp;D</h3>
       <p>Learning &amp; advancing ideas<br /><sub>Research · Prototypes · Experiments</sub></p>
     </td>
     <td align="center" width="50%">
-      <h3>🌐 Open Source</h3>
+      <img src="./assets/icon-opensource.svg" width="56" height="56" alt="Open Source" /><h3>Open Source</h3>
       <p>Collaboration &amp; sharing<br /><sub>Community · Knowledge · Code</sub></p>
     </td>
   </tr>
@@ -146,7 +154,11 @@ motto:   Innovate · Build · Evolve
 
 <div align="center">
 
-### Think Beyond · Build Beyond · Evolve Beyond
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" />
+  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=1D4ED8&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" />
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" alt="Think Beyond · Build Beyond · Evolve Beyond" />
+</picture>
 
 Meaningful innovation begins with curiosity, grows through  
 experimentation, and becomes reality through execution.
@@ -309,4 +321,12 @@ experimentation, and becomes reality through execution.
 
 <sub>Think Beyond · Build Beyond · Evolve Beyond — Innovate. Build. Evolve.</sub>
 
+</div>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
+  <img src="./assets/wave-dark.svg" width="100%" height="90" alt="DECEREON animated wave" />
+</picture>
 </div>

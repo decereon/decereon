@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/logo.svg" width="100" height="100" alt="DECEREON Logo" />
+<img src="./assets/logo.svg" width="110" height="110" alt="DECEREON Logo" />
 
 <h1 align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=900&size=42&duration=3000&pause=2000&color=3B7BFF&center=true&vCenter=true&width=320&height=55&lines=DECEREON" alt="DECEREON" />

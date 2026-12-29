@@ -238,35 +238,51 @@ experimentation, and becomes reality through execution.
 
 ## 🛠️ Tech Stack
 
-<p align="center"><strong>⌨️ Languages</strong></p>
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tech-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/tech-light.svg" />
+  <img src="./assets/tech-dark.svg" width="100%" alt="DECEREON tech stack code window" />
+</picture>
+</div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0e1a2b?style=flat-square&logo=python&logoColor=3b7bff" alt="Python" />
-  <img src="https://img.shields.io/badge/JavaScript-0e1a2b?style=flat-square&logo=javascript&logoColor=3b7bff" alt="JavaScript" />
-  <img src="https://img.shields.io/badge/TypeScript-0e1a2b?style=flat-square&logo=typescript&logoColor=3b7bff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0e1a2b?style=flat-square&logo=cplusplus&logoColor=3b7bff" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust-0e1a2b?style=flat-square&logo=rust&logoColor=3b7bff" alt="Rust" />
-  <img src="https://img.shields.io/badge/Go-0e1a2b?style=flat-square&logo=go&logoColor=3b7bff" alt="Go" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=00D4FF&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=1D4ED8&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=00D4FF&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" alt="Core technologies" />
+  </picture>
 </p>
 
-<p align="center"><strong>🤖 AI / ML</strong></p>
+<p align="center"><strong>⌨️ Languages</strong><br /><sub>Core languages for systems, AI and the web</sub></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-0e1a2b?style=flat-square&logo=tensorflow&logoColor=3b7bff" alt="TensorFlow" />
-  <img src="https://img.shields.io/badge/PyTorch-0e1a2b?style=flat-square&logo=pytorch&logoColor=3b7bff" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenAI-0e1a2b?style=flat-square&logo=openai&logoColor=3b7bff" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/HuggingFace-0e1a2b?style=flat-square&logo=huggingface&logoColor=3b7bff" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/Python-0e1a2b?style=for-the-badge&logo=python&logoColor=3b7bff" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-0e1a2b?style=for-the-badge&logo=javascript&logoColor=3b7bff" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/TypeScript-0e1a2b?style=for-the-badge&logo=typescript&logoColor=3b7bff" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0e1a2b?style=for-the-badge&logo=cplusplus&logoColor=3b7bff" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-0e1a2b?style=for-the-badge&logo=rust&logoColor=3b7bff" alt="Rust" />
+  <img src="https://img.shields.io/badge/Go-0e1a2b?style=for-the-badge&logo=go&logoColor=3b7bff" alt="Go" />
 </p>
 
-<p align="center"><strong>☁️ Web &amp; Cloud</strong></p>
+<p align="center"><strong>🤖 AI / ML</strong><br /><sub>Frameworks for intelligent systems</sub></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-0e1a2b?style=flat-square&logo=react&logoColor=3b7bff" alt="React" />
-  <img src="https://img.shields.io/badge/Next.js-0e1a2b?style=flat-square&logo=nextdotjs&logoColor=3b7bff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-0e1a2b?style=flat-square&logo=nodedotjs&logoColor=3b7bff" alt="Node.js" />
-  <img src="https://img.shields.io/badge/Docker-0e1a2b?style=flat-square&logo=docker&logoColor=3b7bff" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-0e1a2b?style=flat-square&logo=amazonwebservices&logoColor=3b7bff" alt="AWS" />
-  <img src="https://img.shields.io/badge/Kubernetes-0e1a2b?style=flat-square&logo=kubernetes&logoColor=3b7bff" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/TensorFlow-0e1a2b?style=for-the-badge&logo=tensorflow&logoColor=3b7bff" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/PyTorch-0e1a2b?style=for-the-badge&logo=pytorch&logoColor=3b7bff" alt="PyTorch" />
+  <img src="https://img.shields.io/badge/OpenAI-0e1a2b?style=for-the-badge&logo=openai&logoColor=3b7bff" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/HuggingFace-0e1a2b?style=for-the-badge&logo=huggingface&logoColor=3b7bff" alt="HuggingFace" />
+</p>
+
+<p align="center"><strong>☁️ Web &amp; Cloud</strong><br /><sub>Platforms to build, ship and scale</sub></p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/React-0e1a2b?style=for-the-badge&logo=react&logoColor=3b7bff" alt="React" />
+  <img src="https://img.shields.io/badge/Next.js-0e1a2b?style=for-the-badge&logo=nextdotjs&logoColor=3b7bff" alt="Next.js" />
+  <img src="https://img.shields.io/badge/Node.js-0e1a2b?style=for-the-badge&logo=nodedotjs&logoColor=3b7bff" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Docker-0e1a2b?style=for-the-badge&logo=docker&logoColor=3b7bff" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-0e1a2b?style=for-the-badge&logo=amazonwebservices&logoColor=3b7bff" alt="AWS" />
+  <img src="https://img.shields.io/badge/Kubernetes-0e1a2b?style=for-the-badge&logo=kubernetes&logoColor=3b7bff" alt="Kubernetes" />
 </p>
 
 <div align="center">

@@ -6,21 +6,21 @@
   <img src="./assets/logo-dark.svg" width="120" height="120" alt="DECEREON Logo" />
 </picture>
 
-<h1 align="center">
+<div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg" />
-    <img src="./assets/wordmark-dark.svg" width="340" alt="DECEREON" />
+    <img src="./assets/wordmark-dark.svg" width="380" alt="DECEREON" />
   </picture>
-</h1>
+</div>
 
-<p align="center">
+<div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=14&duration=3000&pause=1000&color=0284C7&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=14&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=300&height=30&lines=Building+the+Future+of+Intelligence;AI+%7C+Software+%7C+Innovation" alt="Tagline" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/tagline-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/tagline-light.svg" />
+    <img src="./assets/tagline-dark.svg" width="460" alt="Building the Future of Intelligence — AI, Software, Innovation" />
   </picture>
-</p>
+</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=flat-square&labelColor=0e1a2b" alt="Status: Building the Future" />
@@ -42,15 +42,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
-  <img src="./assets/wave-dark.svg" width="100%" height="90" alt="DECEREON animated wave" />
-</picture>
-</div>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+  <img src="./assets/wave-dark.svg" width="100%" height="64" alt="DECEREON animated wave" />
 </picture>
 </div>
 

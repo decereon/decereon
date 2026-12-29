@@ -1,25 +1,9 @@
 <div align="center">
-
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg" />
-  <img src="./assets/logo-dark.svg" width="130" height="130" alt="DECEREON Logo" />
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
+  <img src="./assets/hero-dark.svg" width="100%" alt="DECEREON — Building the Future of Intelligence" />
 </picture>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg" />
-    <img src="./assets/wordmark-dark.svg" width="520" alt="DECEREON" />
-  </picture>
-</div>
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/tagline-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/tagline-light.svg" />
-    <img src="./assets/tagline-dark.svg" width="560" alt="Building the Future of Intelligence — AI, Software, Innovation" />
-  </picture>
 </div>
 
 <p align="center">

@@ -1,88 +1,68 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="DECEREON — Building the Future of Intelligence">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="DECEREON — Building the Future of Intelligence">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#030712"/>
-      <stop offset="0.45" stop-color="#0b0620"/>
-      <stop offset="1" stop-color="#001b2e"/>
+      <stop offset="0" stop-color="#020617"/>
+      <stop offset="0.45" stop-color="#0a1f44"/>
+      <stop offset="0.78" stop-color="#075985"/>
+      <stop offset="1" stop-color="#0891b2"/>
     </linearGradient>
     <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0" stop-color="#00e5ff"/>
-      <stop offset="0.55" stop-color="#7c3aed"/>
-      <stop offset="1" stop-color="#ec4899"/>
+      <stop offset="0" stop-color="#22d3ee"/>
+      <stop offset="0.55" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
     </linearGradient>
-    <radialGradient id="core" cx="0.38" cy="0.34" r="0.85">
-      <stop offset="0" stop-color="#ffffff"/>
-      <stop offset="0.22" stop-color="#67e8f9"/>
-      <stop offset="0.58" stop-color="#7c3aed"/>
-      <stop offset="1" stop-color="#1e1b4b"/>
+    <radialGradient id="glow" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#22d3ee" stop-opacity="0.38"/>
+      <stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="glowCyan" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#00e5ff" stop-opacity="0.42"/>
-      <stop offset="1" stop-color="#00e5ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="glowViolet" cx="0.5" cy="0.5" r="0.5">
-      <stop offset="0" stop-color="#7c3aed" stop-opacity="0.5"/>
-      <stop offset="1" stop-color="#7c3aed" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="grid" width="42" height="42" patternUnits="userSpaceOnUse">
-      <path d="M42 0H0V42" fill="none" stroke="#ffffff" stroke-opacity="0.045"/>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0V44" fill="none" stroke="#ffffff" stroke-opacity="0.04"/>
     </pattern>
-    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="14"/>
-    </filter>
   </defs>
 
-  <rect width="1200" height="380" fill="url(#bg)"/>
-  <rect width="1200" height="380" fill="url(#grid)"/>
-  <circle cx="180" cy="28" r="250" fill="url(#glowViolet)"/>
-  <circle cx="1040" cy="330" r="280" fill="url(#glowCyan)"/>
-  <circle cx="930" cy="188" r="170" fill="url(#glowViolet)" opacity="0.75"/>
+  <rect width="1200" height="420" fill="url(#bg)"/>
+  <rect width="1200" height="420" fill="url(#grid)"/>
+  <circle cx="600" cy="168" r="300" fill="url(#glow)"/>
+  <circle cx="120" cy="40" r="190" fill="url(#glow)" opacity="0.55"/>
+  <circle cx="1100" cy="70" r="210" fill="url(#glow)" opacity="0.45"/>
 
-  <!-- Ambient particles -->
   <g fill="#ffffff">
-    <circle cx="96" cy="62" r="2" opacity="0.65"/><circle cx="238" cy="42" r="1.6" opacity="0.45"/>
-    <circle cx="612" cy="58" r="2" opacity="0.5"/><circle cx="726" cy="96" r="1.5" opacity="0.4"/>
-    <circle cx="112" cy="318" r="1.8" opacity="0.45"/><circle cx="520" cy="332" r="2" opacity="0.5"/>
-    <circle cx="1086" cy="62" r="2.2" opacity="0.65"/><circle cx="1132" cy="292" r="1.7" opacity="0.5"/>
+    <circle cx="110" cy="70" r="2" opacity="0.7"/><circle cx="250" cy="44" r="1.6" opacity="0.5"/>
+    <circle cx="430" cy="82" r="1.8" opacity="0.55"/><circle cx="790" cy="52" r="2" opacity="0.6"/>
+    <circle cx="980" cy="88" r="1.6" opacity="0.5"/><circle cx="1090" cy="150" r="2.2" opacity="0.65"/>
+    <circle cx="170" cy="190" r="1.7" opacity="0.45"/><circle cx="1035" cy="235" r="1.8" opacity="0.5"/>
   </g>
 
-  <!-- Neural core -->
-  <g>
-    <circle cx="930" cy="190" r="132" fill="none" stroke="url(#accent)" stroke-opacity="0.28" stroke-width="1.5" stroke-dasharray="4 10"/>
-    <circle cx="930" cy="190" r="104" fill="none" stroke="#00e5ff" stroke-opacity="0.3" stroke-width="1.5"/>
-    <circle cx="930" cy="190" r="76" fill="none" stroke="#a78bfa" stroke-opacity="0.42" stroke-width="1.5" stroke-dasharray="52 18"/>
-    <g stroke="#67e8f9" stroke-opacity="0.55" stroke-width="1.4">
-      <path d="M930 190 L826 118"/><path d="M930 190 L1034 112"/><path d="M930 190 L1052 232"/>
-      <path d="M930 190 L850 286"/><path d="M930 190 L930 72"/><path d="M826 118 L930 72"/>
-      <path d="M930 72 L1034 112"/><path d="M1034 112 L1052 232"/><path d="M1052 232 L850 286"/>
-      <path d="M850 286 L826 118"/>
-    </g>
-    <circle cx="930" cy="190" r="48" fill="#7c3aed" opacity="0.55" filter="url(#soft)"/>
-    <circle cx="930" cy="190" r="39" fill="url(#core)"/>
-    <circle cx="916" cy="174" r="10" fill="#ffffff" opacity="0.9"/>
-    <g>
-      <circle cx="826" cy="118" r="8" fill="#00e5ff"/><circle cx="1034" cy="112" r="9" fill="#a78bfa"/>
-      <circle cx="1052" cy="232" r="8" fill="#ec4899"/><circle cx="850" cy="286" r="9" fill="#67e8f9"/>
-      <circle cx="930" cy="72" r="7" fill="#ffffff"/>
-    </g>
+  <!-- Animated waves -->
+  <g opacity="0.32">
+    <path d="M0 330 C150 292 300 368 450 330 C600 292 750 368 900 330 C1050 292 1200 368 1350 330 C1500 292 1650 368 1800 330 L1800 420 L0 420 Z" fill="#0ea5e9">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-900 0" dur="11s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g opacity="0.42">
+    <path d="M0 358 C180 318 360 394 540 358 C720 322 900 394 1080 358 C1260 322 1440 394 1620 358 C1800 322 1980 394 2160 358 L2160 420 L0 420 Z" fill="#22d3ee">
+      <animateTransform attributeName="transform" type="translate" from="-1080 0" to="0 0" dur="8s" repeatCount="indefinite"/>
+    </path>
+  </g>
+  <g opacity="0.55">
+    <path d="M0 386 C200 350 400 414 600 386 C800 358 1000 414 1200 386 C1400 358 1600 414 1800 386 L1800 420 L0 420 Z" fill="#a5f3fc">
+      <animateTransform attributeName="transform" type="translate" from="0 0" to="-1200 0" dur="13s" repeatCount="indefinite"/>
+    </path>
   </g>
 
-  <!-- Brand lockup -->
-  <g font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
-    <rect x="82" y="66" width="46" height="5" rx="2.5" fill="url(#accent)"/>
-    <text x="80" y="152" font-size="82" font-weight="800" letter-spacing="10" fill="#ffffff">DECEREON</text>
-    <text x="84" y="202" font-size="31" font-weight="600" letter-spacing="1" fill="url(#accent)">Building the Future of Intelligence</text>
-    <text x="85" y="244" font-size="15" font-weight="700" letter-spacing="4.5" fill="#c7d2fe">AI  ·  SOFTWARE  ·  INNOVATION</text>
+  <g text-anchor="middle" font-family="Inter, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif">
+    <rect x="552" y="58" width="96" height="5" rx="2.5" fill="url(#accent)"/>
+    <text x="612" y="150" font-size="84" font-weight="800" letter-spacing="24" fill="#ffffff">DECEREON</text>
+    <text x="600" y="202" font-size="32" font-weight="600" fill="url(#accent)">Building the Future of Intelligence</text>
+    <text x="600" y="240" font-size="15" font-weight="700" letter-spacing="5" fill="#bae6fd">BEYOND THE LIMITS OF INTELLIGENCE</text>
 
-    <g font-size="14" font-weight="700" letter-spacing="1.6">
-      <rect x="84" y="278" width="148" height="36" rx="18" fill="#00e5ff" fill-opacity="0.1" stroke="#00e5ff" stroke-opacity="0.55"/>
-      <text x="158" y="301" text-anchor="middle" fill="#a5f3fc">THINK BEYOND</text>
-      <rect x="246" y="278" width="150" height="36" rx="18" fill="#7c3aed" fill-opacity="0.16" stroke="#a78bfa" stroke-opacity="0.6"/>
-      <text x="321" y="301" text-anchor="middle" fill="#ddd6fe">BUILD BEYOND</text>
-      <rect x="410" y="278" width="160" height="36" rx="18" fill="#ec4899" fill-opacity="0.1" stroke="#ec4899" stroke-opacity="0.5"/>
-      <text x="490" y="301" text-anchor="middle" fill="#fbcfe8">EVOLVE BEYOND</text>
+    <g font-size="14" font-weight="700" letter-spacing="1.8">
+      <rect x="360" y="268" width="150" height="38" rx="19" fill="#22d3ee" fill-opacity="0.12" stroke="#22d3ee" stroke-opacity="0.65"/>
+      <text x="435" y="292" fill="#cffafe">THINK BEYOND</text>
+      <rect x="526" y="268" width="150" height="38" rx="19" fill="#38bdf8" fill-opacity="0.14" stroke="#38bdf8" stroke-opacity="0.65"/>
+      <text x="601" y="292" fill="#e0f2fe">BUILD BEYOND</text>
+      <rect x="692" y="268" width="158" height="38" rx="19" fill="#a78bfa" fill-opacity="0.14" stroke="#a78bfa" stroke-opacity="0.65"/>
+      <text x="771" y="292" fill="#ede9fe">EVOLVE BEYOND</text>
     </g>
   </g>
-
-  <rect x="0" y="376" width="1200" height="4" fill="url(#accent)"/>
 </svg>

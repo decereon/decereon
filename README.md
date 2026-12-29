@@ -111,6 +111,8 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 
 ## 🎯 Our Focus
 
+<p align="center"><sub>Six frontiers, one direction — intelligent technology for tomorrow.</sub></p>
+
 <table>
   <tr>
     <td align="center" width="50%">
@@ -153,6 +155,14 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 </div>
 
 ## 🔭 Vision · 🎯 Mission
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/vision-mission-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/vision-mission-light.svg" />
+  <img src="./assets/vision-mission-dark.svg" width="100%" alt="DECEREON vision and mission" />
+</picture>
+</div>
 
 <table>
   <tr>
@@ -199,15 +209,15 @@ experimentation, and becomes reality through execution.
 <table>
   <tr>
     <td align="center" width="33%" valign="top">
-      <strong>01 · Curiosity</strong><br />
+      <img src="./assets/icon-curiosity.svg" width="52" height="52" alt="Curiosity" /><br /><strong>01 · Curiosity</strong><br />
       <sub>Ask better questions and explore new ideas.</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <strong>02 · Experimentation</strong><br />
+      <img src="./assets/icon-experiment.svg" width="52" height="52" alt="Experimentation" /><br /><strong>02 · Experimentation</strong><br />
       <sub>Learn by building, testing, and improving.</sub>
     </td>
     <td align="center" width="33%" valign="top">
-      <strong>03 · Execution</strong><br />
+      <img src="./assets/icon-execution.svg" width="52" height="52" alt="Execution" /><br /><strong>03 · Execution</strong><br />
       <sub>Turn ideas into real, useful technology.</sub>
     </td>
   </tr>
@@ -333,6 +343,14 @@ experimentation, and becomes reality through execution.
 </div>
 
 ## 📫 Connect With DECEREON
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." />
+    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=1D4ED8&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." />
+    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." alt="Let's build the future" />
+  </picture>
+</p>
 
 <div align="center">
 

@@ -296,6 +296,23 @@ experimentation, and becomes reality through execution.
 ## 📊 GitHub Analytics
 
 <div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/analytics-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/analytics-light.svg" />
+  <img src="./assets/analytics-dark.svg" width="100%" alt="DECEREON live analytics" />
+</picture>
+</div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=decereon&label=PROFILE%20VIEWS&color=3b7bff&style=for-the-badge" alt="Profile views" />
+  <img src="https://img.shields.io/badge/LIVE%20STATS-UPDATED%20AUTOMATICALLY-00d4ff?style=for-the-badge&labelColor=0e1a2b" alt="Live stats updated automatically" />
+</p>
+
+<p align="center"><sub>Real numbers, straight from GitHub — no fake stats, ever.</sub></p>
+
+<p align="center"><strong>📈 Overview &amp; Top Languages</strong></p>
+
+<div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=decereon&show_icons=true&bg_color=0e1a2b&title_color=3b7bff&icon_color=00d4ff&text_color=cbd5f0&border_color=1e2a44&include_all_commits=true&count_private=true" />
@@ -309,6 +326,8 @@ experimentation, and becomes reality through execution.
 </picture>
 
 <br />
+
+<p align="center"><strong>🔥 Contribution Streak</strong></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" />
@@ -327,6 +346,8 @@ experimentation, and becomes reality through execution.
 </div>
 
 ## 📈 Contribution Activity
+
+<p align="center"><sub>Every commit, every day — the journey of building DECEREON in public.</sub></p>
 
 <div align="center">
 

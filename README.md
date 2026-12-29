@@ -3,14 +3,14 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/logo-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/logo-light.svg" />
-  <img src="./assets/logo-dark.svg" width="120" height="120" alt="DECEREON Logo" />
+  <img src="./assets/logo-dark.svg" width="190" height="190" alt="DECEREON Logo" />
 </picture>
 
 <div align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg" />
-    <img src="./assets/wordmark-dark.svg" width="380" alt="DECEREON" />
+    <img src="./assets/wordmark-dark.svg" width="100%" alt="DECEREON" />
   </picture>
 </div>
 
@@ -18,23 +18,23 @@
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/tagline-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/tagline-light.svg" />
-    <img src="./assets/tagline-dark.svg" width="460" alt="Building the Future of Intelligence — AI, Software, Innovation" />
+    <img src="./assets/tagline-dark.svg" width="100%" alt="Building the Future of Intelligence — AI, Software, Innovation" />
   </picture>
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=flat-square&labelColor=0e1a2b" alt="Status: Building the Future" />
-  <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20SOFTWARE-00d4ff?style=flat-square&labelColor=0e1a2b" alt="Focus: AI and Software" />
+  <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=for-the-badge&labelColor=0e1a2b" alt="Status: Building the Future" />
+  <img src="https://img.shields.io/badge/FOCUS-AI%20%7C%20SOFTWARE-00d4ff?style=for-the-badge&labelColor=0e1a2b" alt="Focus: AI and Software" />
 </p>
 
-<p align="center">
+<h3 align="center">
   <a href="#-about-decereon"><strong>About</strong></a> &nbsp;·&nbsp;
   <a href="#-our-focus"><strong>Focus</strong></a> &nbsp;·&nbsp;
   <a href="#-vision--mission"><strong>Vision</strong></a> &nbsp;·&nbsp;
   <a href="#-tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
   <a href="#-github-analytics"><strong>Analytics</strong></a> &nbsp;·&nbsp;
   <a href="#-connect-with-decereon"><strong>Connect</strong></a>
-</p>
+</h3>
 
 </div>
 

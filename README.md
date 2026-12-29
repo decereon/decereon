@@ -7,7 +7,11 @@
 </picture>
 
 <h1 align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=900&size=42&duration=3000&pause=2000&color=3B7BFF&center=true&vCenter=true&width=320&height=55&lines=DECEREON" alt="DECEREON" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/wordmark-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/wordmark-light.svg" />
+    <img src="./assets/wordmark-dark.svg" width="340" alt="DECEREON" />
+  </picture>
 </h1>
 
 <p align="center">
@@ -198,7 +202,7 @@ experimentation, and becomes reality through execution.
 
 ## 🛠️ Tech Stack
 
-<p align="center"><strong>Languages</strong></p>
+<p align="center"><strong>⌨️ Languages</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Python-0e1a2b?style=flat-square&logo=python&logoColor=3b7bff" alt="Python" />
@@ -209,7 +213,7 @@ experimentation, and becomes reality through execution.
   <img src="https://img.shields.io/badge/Go-0e1a2b?style=flat-square&logo=go&logoColor=3b7bff" alt="Go" />
 </p>
 
-<p align="center"><strong>AI / ML</strong></p>
+<p align="center"><strong>🤖 AI / ML</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/TensorFlow-0e1a2b?style=flat-square&logo=tensorflow&logoColor=3b7bff" alt="TensorFlow" />
@@ -218,7 +222,7 @@ experimentation, and becomes reality through execution.
   <img src="https://img.shields.io/badge/HuggingFace-0e1a2b?style=flat-square&logo=huggingface&logoColor=3b7bff" alt="HuggingFace" />
 </p>
 
-<p align="center"><strong>Web &amp; Cloud</strong></p>
+<p align="center"><strong>☁️ Web &amp; Cloud</strong></p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/React-0e1a2b?style=flat-square&logo=react&logoColor=3b7bff" alt="React" />
@@ -296,10 +300,10 @@ experimentation, and becomes reality through execution.
 
 <p align="center">
   <a href="https://github.com/decereon">
-    <img src="https://img.shields.io/badge/GitHub-decereon-0e1a2b?style=flat-square&logo=github&logoColor=3b7bff&labelColor=050a13" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-decereon-0e1a2b?style=for-the-badge&logo=github&logoColor=3b7bff&labelColor=050a13" alt="GitHub" />
   </a>
   <a href="mailto:decereon@gmail.com">
-    <img src="https://img.shields.io/badge/Email-decereon%40gmail.com-0e1a2b?style=flat-square&logo=gmail&logoColor=3b7bff&labelColor=050a13" alt="Email" />
+    <img src="https://img.shields.io/badge/Email-decereon%40gmail.com-0e1a2b?style=for-the-badge&logo=gmail&logoColor=3b7bff&labelColor=050a13" alt="Email" />
   </a>
 </p>
 
@@ -320,6 +324,8 @@ experimentation, and becomes reality through execution.
 **Building the Future of Intelligence**
 
 <sub>Think Beyond · Build Beyond · Evolve Beyond — Innovate. Build. Evolve.</sub>
+
+<sub><a href="#-about-decereon">⬆ Back to top</a></sub>
 
 </div>
 

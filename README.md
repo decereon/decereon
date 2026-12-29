@@ -4,7 +4,6 @@
   <source media="(prefers-color-scheme: light)" srcset="./assets/hero-light.svg" />
   <img src="./assets/hero-dark.svg" width="100%" alt="DECEREON — Building the Future of Intelligence" />
 </picture>
-</div>
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-BUILDING%20THE%20FUTURE-3b7bff?style=flat-square&labelColor=0e1a2b" alt="Status: Building the Future" />
@@ -12,14 +11,13 @@
 </p>
 
 <p align="center">
-  <a href="#-about-decereon"><strong>About</strong></a> &nbsp;·&nbsp;
-  <a href="#-our-focus"><strong>Focus</strong></a> &nbsp;·&nbsp;
-  <a href="#-vision--mission"><strong>Vision</strong></a> &nbsp;·&nbsp;
-  <a href="#-tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
-  <a href="#-github-analytics"><strong>Analytics</strong></a> &nbsp;·&nbsp;
-  <a href="#-connect-with-decereon"><strong>Connect</strong></a>
+  <a href="#about-decereon"><strong>About</strong></a> &nbsp;·&nbsp;
+  <a href="#our-focus"><strong>Focus</strong></a> &nbsp;·&nbsp;
+  <a href="#vision--mission"><strong>Vision</strong></a> &nbsp;·&nbsp;
+  <a href="#tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
+  <a href="#github-analytics"><strong>Analytics</strong></a> &nbsp;·&nbsp;
+  <a href="#connect"><strong>Connect</strong></a>
 </p>
-
 </div>
 
 <div align="center">
@@ -30,7 +28,7 @@
 </picture>
 </div>
 
-## 🌌 About DECEREON
+## About DECEREON
 
 <div align="center">
 <picture>
@@ -40,41 +38,16 @@
 </picture>
 </div>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=1D4ED8&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=We+explore+AI.;We+build+software.;We+advance+innovation." alt="We explore AI. We build software. We advance innovation." />
-  </picture>
-</p>
+**DECEREON** is a technology brand focused on the intersection of artificial intelligence, software engineering, and emerging technologies. We believe intelligence is not a destination — it is a continuous evolution.
 
-Welcome to **DECEREON** — a technology-driven brand exploring **AI**, **software**, and **next-generation innovation**.
-
-Technology is more than a tool — it's the foundation of tomorrow's possibilities.
-
-Our ambition is to contribute to a future where intelligent technology empowers people, transforms industries, and expands the boundaries of human potential.
-
-> **Think Beyond. Build Beyond. Evolve Beyond.**
-> Every DECEREON project starts with one question — *what becomes possible if we refuse to accept today's limits?*
+> *"Think Beyond. Build Beyond. Evolve Beyond."*
 
 <table width="100%">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <img src="./assets/icon-ai.svg" width="52" height="52" alt="AI" /><br />
-      <strong>Explore</strong><br />
-      <sub>Artificial intelligence &amp; intelligent systems</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="./assets/icon-software.svg" width="52" height="52" alt="Software" /><br />
-      <strong>Build</strong><br />
-      <sub>Modern software &amp; scalable platforms</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="./assets/icon-innovation.svg" width="52" height="52" alt="Innovation" /><br />
-      <strong>Evolve</strong><br />
-      <sub>Next-generation ideas &amp; innovation</sub>
-    </td>
-  </tr>
+<tr>
+<td width="33%" align="center"><img src="./assets/icon-ai.svg" width="52" height="52" alt="Explore" /><br /><strong>Explore</strong><br /><sub>Question assumptions.<br />Map unknown territory.</sub></td>
+<td width="34%" align="center"><img src="./assets/icon-software.svg" width="52" height="52" alt="Build" /><br /><strong>Build</strong><br /><sub>Turn insight into<br />working systems.</sub></td>
+<td width="33%" align="center"><img src="./assets/icon-innovation.svg" width="52" height="52" alt="Evolve" /><br /><strong>Evolve</strong><br /><sub>Iterate. Refine.<br />Surpass.</sub></td>
+</tr>
 </table>
 
 <div align="center">
@@ -85,41 +58,23 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 </picture>
 </div>
 
-## 🎯 Our Focus
+## Our Focus
 
 <p align="center"><sub>Six frontiers, one direction — intelligent technology for tomorrow.</sub></p>
 
 <table width="100%">
-  <tr>
-    <td align="center" width="50%">
-      <img src="./assets/icon-ai.svg" width="56" height="56" alt="AI" /><h3>AI</h3>
-      <p>Intelligent systems &amp; AI solutions<br /><sub>Machine Learning · LLMs · AI Agents</sub></p>
-    </td>
-    <td align="center" width="50%">
-      <img src="./assets/icon-software.svg" width="56" height="56" alt="Software" /><h3>Software</h3>
-      <p>Modern, scalable architecture<br /><sub>Web · APIs · Cloud Systems</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="./assets/icon-emerging.svg" width="56" height="56" alt="Emerging Tech" /><h3>Emerging Tech</h3>
-      <p>Technologies shaping tomorrow<br /><sub>Automation · Robotics · Edge AI</sub></p>
-    </td>
-    <td align="center" width="50%">
-      <img src="./assets/icon-innovation.svg" width="56" height="56" alt="Innovation" /><h3>Innovation</h3>
-      <p>New possibilities through tech<br /><sub>Products · Platforms · Experiences</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <img src="./assets/icon-rnd.svg" width="56" height="56" alt="R&D" /><h3>R&amp;D</h3>
-      <p>Learning &amp; advancing ideas<br /><sub>Research · Prototypes · Experiments</sub></p>
-    </td>
-    <td align="center" width="50%">
-      <img src="./assets/icon-opensource.svg" width="56" height="56" alt="Open Source" /><h3>Open Source</h3>
-      <p>Collaboration &amp; sharing<br /><sub>Community · Knowledge · Code</sub></p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" align="center"><img src="./assets/icon-ai.svg" width="56" height="56" alt="Artificial Intelligence" /><br /><strong>Artificial Intelligence</strong><br /><sub>Neural architectures, reasoning systems, and applied intelligence.</sub><br /><sub><code>LLMs · Vision · Agents · Inference</code></sub></td>
+<td width="50%" align="center"><img src="./assets/icon-software.svg" width="56" height="56" alt="Software Engineering" /><br /><strong>Software Engineering</strong><br /><sub>Scalable systems, clean architecture, developer tooling.</sub><br /><sub><code>Systems · APIs · Infrastructure · DX</code></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="./assets/icon-emerging.svg" width="56" height="56" alt="Emerging Technologies" /><br /><strong>Emerging Technologies</strong><br /><sub>Frontier tools and paradigms before they become mainstream.</sub><br /><sub><code>Edge · Quantum · Spatial · Robotics</code></sub></td>
+<td width="50%" align="center"><img src="./assets/icon-innovation.svg" width="56" height="56" alt="Digital Innovation" /><br /><strong>Digital Innovation</strong><br /><sub>New interfaces, new products, new ways of working.</sub><br /><sub><code>Design · Prototyping · Product</code></sub></td>
+</tr>
+<tr>
+<td width="50%" align="center"><img src="./assets/icon-rnd.svg" width="56" height="56" alt="Research and Development" /><br /><strong>Research &amp; Development</strong><br /><sub>Experiments that become foundations.</sub><br /><sub><code>Papers · Benchmarks · Prototypes</code></sub></td>
+<td width="50%" align="center"><img src="./assets/icon-opensource.svg" width="56" height="56" alt="Open Source" /><br /><strong>Open Source</strong><br /><sub>Build in public. Share the infrastructure of progress.</sub><br /><sub><code>Community · Transparency · Reuse</code></sub></td>
+</tr>
 </table>
 
 <div align="center">
@@ -130,7 +85,7 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 </picture>
 </div>
 
-## 🔭 Vision · 🎯 Mission
+## Vision · Mission
 
 <div align="center">
 <picture>
@@ -141,16 +96,26 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 </div>
 
 <table width="100%">
-  <tr>
-    <td align="center" width="50%" valign="top">
-      <h3>🔭 Our Vision</h3>
-      <p>Intelligent technology that expands human capabilities and creates endless possibilities.<br /><sub>Beyond the Limits of Intelligence</sub></p>
-    </td>
-    <td align="center" width="50%" valign="top">
-      <h3>🎯 Our Mission</h3>
-      <p>Innovative technologies that solve meaningful real-world challenges.<br /><sub>Building the Future of Intelligence</sub></p>
-    </td>
-  </tr>
+<tr>
+<td width="50%" valign="top">
+
+### Vision
+
+A future where intelligence is **accessible, ethical, and deeply integrated** into how humanity builds and evolves. DECEREON exists to push that boundary — not by following trends, but by engineering what comes next.
+
+<sub>*Intelligence that expands human capability.*</sub>
+
+</td>
+<td width="50%" valign="top">
+
+### Mission
+
+To **research, build, and open-source** technology that expands what individuals and organizations can achieve. Every project is a step toward a more intelligent, more capable digital world.
+
+<sub>*Real technology for real-world challenges.*</sub>
+
+</td>
+</tr>
 </table>
 
 <div align="center">
@@ -161,42 +126,16 @@ Our ambition is to contribute to a future where intelligent technology empowers 
 </picture>
 </div>
 
-## ✦ Our Philosophy
+## Philosophy
 
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" />
-  <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=1D4ED8&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" />
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=800&size=20&duration=2800&pause=1000&color=00D4FF&center=true&vCenter=true&width=320&height=36&lines=Think+Beyond;Build+Beyond;Evolve+Beyond" alt="Think Beyond · Build Beyond · Evolve Beyond" />
-</picture>
-
-Meaningful innovation begins with curiosity, grows through  
-experimentation, and becomes reality through execution.
-
-</div>
-
-<div align="center">
-
-**💭 Curiosity** &nbsp;➜&nbsp; **🧪 Experimentation** &nbsp;➜&nbsp; **⚡ Execution**
-
-</div>
+<p align="center"><strong>Think Beyond &nbsp;➜&nbsp; Build Beyond &nbsp;➜&nbsp; Evolve Beyond</strong></p>
 
 <table width="100%">
-  <tr>
-    <td align="center" width="33%" valign="top">
-      <img src="./assets/icon-curiosity.svg" width="52" height="52" alt="Curiosity" /><br /><strong>01 · Curiosity</strong><br />
-      <sub>Ask better questions and explore new ideas.</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="./assets/icon-experiment.svg" width="52" height="52" alt="Experimentation" /><br /><strong>02 · Experimentation</strong><br />
-      <sub>Learn by building, testing, and improving.</sub>
-    </td>
-    <td align="center" width="33%" valign="top">
-      <img src="./assets/icon-execution.svg" width="52" height="52" alt="Execution" /><br /><strong>03 · Execution</strong><br />
-      <sub>Turn ideas into real, useful technology.</sub>
-    </td>
-  </tr>
+<tr>
+<td width="33%" align="center"><img src="./assets/icon-curiosity.svg" width="52" height="52" alt="Curiosity" /><br /><strong>01 · Curiosity</strong><br /><sub>Ask the question<br />nobody asked.</sub></td>
+<td width="34%" align="center"><img src="./assets/icon-experiment.svg" width="52" height="52" alt="Experimentation" /><br /><strong>02 · Experimentation</strong><br /><sub>Test the idea<br />nobody tried.</sub></td>
+<td width="33%" align="center"><img src="./assets/icon-execution.svg" width="52" height="52" alt="Execution" /><br /><strong>03 · Execution</strong><br /><sub>Ship the thing<br />nobody shipped.</sub></td>
+</tr>
 </table>
 
 <div align="center">
@@ -207,7 +146,7 @@ experimentation, and becomes reality through execution.
 </picture>
 </div>
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 <div align="center">
 <picture>
@@ -217,42 +156,34 @@ experimentation, and becomes reality through execution.
 </picture>
 </div>
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=00D4FF&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=1D4ED8&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=15&duration=2400&pause=800&color=00D4FF&center=true&vCenter=true&width=320&height=30&lines=Python+%C2%B7+TypeScript+%C2%B7+Rust;PyTorch+%C2%B7+TensorFlow+%C2%B7+LLMs;React+%C2%B7+Next.js+%C2%B7+Docker" alt="Core technologies" />
-  </picture>
-</p>
-
-<p align="center"><strong>⌨️ Languages</strong><br /><sub>Core languages for systems, AI and the web</sub></p>
+<p align="center"><strong>⌨️ Languages</strong><br /><sub>Core languages for systems, AI and the web.</sub></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-0e1a2b?style=for-the-badge&logo=python&logoColor=3b7bff" alt="Python" />
+  <img src="https://img.shields.io/badge/Python-0e1a2b?style=for-the-badge&logo=python&logoColor=00d4ff" alt="Python" />
   <img src="https://img.shields.io/badge/JavaScript-0e1a2b?style=for-the-badge&logo=javascript&logoColor=3b7bff" alt="JavaScript" />
   <img src="https://img.shields.io/badge/TypeScript-0e1a2b?style=for-the-badge&logo=typescript&logoColor=3b7bff" alt="TypeScript" />
-  <img src="https://img.shields.io/badge/C%2B%2B-0e1a2b?style=for-the-badge&logo=cplusplus&logoColor=3b7bff" alt="C++" />
-  <img src="https://img.shields.io/badge/Rust-0e1a2b?style=for-the-badge&logo=rust&logoColor=3b7bff" alt="Rust" />
+  <img src="https://img.shields.io/badge/C%2B%2B-0e1a2b?style=for-the-badge&logo=cplusplus&logoColor=00d4ff" alt="C++" />
+  <img src="https://img.shields.io/badge/Rust-0e1a2b?style=for-the-badge&logo=rust&logoColor=00d4ff" alt="Rust" />
   <img src="https://img.shields.io/badge/Go-0e1a2b?style=for-the-badge&logo=go&logoColor=3b7bff" alt="Go" />
 </p>
 
-<p align="center"><strong>🤖 AI / ML</strong><br /><sub>Frameworks for intelligent systems</sub></p>
+<p align="center"><strong>🤖 AI / ML</strong><br /><sub>Frameworks and platforms for intelligent systems.</sub></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/TensorFlow-0e1a2b?style=for-the-badge&logo=tensorflow&logoColor=3b7bff" alt="TensorFlow" />
+  <img src="https://img.shields.io/badge/TensorFlow-0e1a2b?style=for-the-badge&logo=tensorflow&logoColor=00d4ff" alt="TensorFlow" />
   <img src="https://img.shields.io/badge/PyTorch-0e1a2b?style=for-the-badge&logo=pytorch&logoColor=3b7bff" alt="PyTorch" />
-  <img src="https://img.shields.io/badge/OpenAI-0e1a2b?style=for-the-badge&logo=openai&logoColor=3b7bff" alt="OpenAI" />
-  <img src="https://img.shields.io/badge/HuggingFace-0e1a2b?style=for-the-badge&logo=huggingface&logoColor=3b7bff" alt="HuggingFace" />
+  <img src="https://img.shields.io/badge/OpenAI-0e1a2b?style=for-the-badge&logo=openai&logoColor=00d4ff" alt="OpenAI" />
+  <img src="https://img.shields.io/badge/HuggingFace-0e1a2b?style=for-the-badge&logo=huggingface&logoColor=3b7bff" alt="Hugging Face" />
 </p>
 
-<p align="center"><strong>☁️ Web &amp; Cloud</strong><br /><sub>Platforms to build, ship and scale</sub></p>
+<p align="center"><strong>☁️ Web &amp; Cloud</strong><br /><sub>Modern web, containers and cloud infrastructure.</sub></p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/React-0e1a2b?style=for-the-badge&logo=react&logoColor=3b7bff" alt="React" />
+  <img src="https://img.shields.io/badge/React-0e1a2b?style=for-the-badge&logo=react&logoColor=00d4ff" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-0e1a2b?style=for-the-badge&logo=nextdotjs&logoColor=3b7bff" alt="Next.js" />
-  <img src="https://img.shields.io/badge/Node.js-0e1a2b?style=for-the-badge&logo=nodedotjs&logoColor=3b7bff" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Node.js-0e1a2b?style=for-the-badge&logo=nodedotjs&logoColor=00d4ff" alt="Node.js" />
   <img src="https://img.shields.io/badge/Docker-0e1a2b?style=for-the-badge&logo=docker&logoColor=3b7bff" alt="Docker" />
-  <img src="https://img.shields.io/badge/AWS-0e1a2b?style=for-the-badge&logo=amazonwebservices&logoColor=3b7bff" alt="AWS" />
+  <img src="https://img.shields.io/badge/AWS-0e1a2b?style=for-the-badge&logo=amazonwebservices&logoColor=00d4ff" alt="AWS" />
   <img src="https://img.shields.io/badge/Kubernetes-0e1a2b?style=for-the-badge&logo=kubernetes&logoColor=3b7bff" alt="Kubernetes" />
 </p>
 
@@ -264,50 +195,34 @@ experimentation, and becomes reality through execution.
 </picture>
 </div>
 
-## 📊 GitHub Analytics
-
-<p align="center"><strong>📈 Overview &amp; Focus Languages</strong></p>
+## GitHub Analytics
 
 <div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/overview-light.svg" />
-  <img src="./assets/overview-dark.svg" width="100%" alt="DECEREON GitHub overview" />
+  <img src="./assets/overview-dark.svg" width="100%" alt="DECEREON overview — real contributions, streak and repositories" />
 </picture>
-
-<br />
+</div>
 
 <p align="center"><strong>🔥 Contribution Streak</strong></p>
 
+<div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" />
   <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=decereon&background=ffffff&border=dbeafe&stroke=1d4ed8&ring=0284c7&fire=0284c7&currStreakNum=0e1a2b&sideNums=0e1a2b&currStreakLabel=1d4ed8&sideLabels=334155&dates=64748b" />
-  <img src="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" width="100%" alt="GitHub streak" />
-</picture>
-
-</div>
-
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
-  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+  <img src="https://streak-stats.demolab.com?user=decereon&background=0e1a2b&border=1e2a44&stroke=3b7bff&ring=00d4ff&fire=00d4ff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=3b7bff&sideLabels=cbd5f0&dates=8899bb" width="100%" alt="DECEREON contribution streak" />
 </picture>
 </div>
 
-## 📈 Contribution Activity
-
-<p align="center"><sub>Every commit, every day — the journey of building DECEREON in public.</sub></p>
+<p align="center"><strong>📈 Contribution Activity</strong><br /><sub>Every commit is a step beyond.</sub></p>
 
 <div align="center">
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=0e1a2b&color=3b7bff&line=00d4ff&point=ffffff&area=true&hide_border=true" />
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=ffffff&color=1d4ed8&line=0284c7&point=0e1a2b&area=true&hide_border=true" />
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=0e1a2b&color=3b7bff&line=00d4ff&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph" width="100%" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=decereon&bg_color=0e1a2b&color=3b7bff&line=00d4ff&point=ffffff&area=true&hide_border=true" width="100%" alt="DECEREON contribution activity graph" />
 </picture>
-
 </div>
 
 <div align="center">
@@ -318,28 +233,14 @@ experimentation, and becomes reality through execution.
 </picture>
 </div>
 
-## 📫 Connect With DECEREON
+## Connect
+
+<p align="center"><sub>Let's build the future. Collaborate with DECEREON.</sub></p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." />
-    <source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=1D4ED8&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." />
-    <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=700&size=16&duration=2600&pause=900&color=00D4FF&center=true&vCenter=true&width=320&height=32&lines=Let%27s+build+the+future.;Collaborate+with+DECEREON.;Think+Beyond.+Build+Beyond." alt="Let's build the future" />
-  </picture>
+  <a href="https://github.com/decereon"><img src="https://img.shields.io/badge/GitHub-decereon-0e1a2b?style=for-the-badge&logo=github&logoColor=00d4ff" alt="GitHub: decereon" /></a>
+  <a href="mailto:decereon@gmail.com"><img src="https://img.shields.io/badge/Email-decereon%40gmail.com-0e1a2b?style=for-the-badge&logo=gmail&logoColor=3b7bff" alt="Email: decereon@gmail.com" /></a>
 </p>
-
-<div align="center">
-
-<p align="center">
-  <a href="https://github.com/decereon">
-    <img src="https://img.shields.io/badge/GitHub-decereon-0e1a2b?style=for-the-badge&logo=github&logoColor=3b7bff&labelColor=050a13" alt="GitHub" />
-  </a>
-  <a href="mailto:decereon@gmail.com">
-    <img src="https://img.shields.io/badge/Email-decereon%40gmail.com-0e1a2b?style=for-the-badge&logo=gmail&logoColor=3b7bff&labelColor=050a13" alt="Email" />
-  </a>
-</p>
-
-</div>
 
 <div align="center">
 <picture>
@@ -351,26 +252,25 @@ experimentation, and becomes reality through execution.
 
 <div align="center">
 
-### 💫 DECEREON
+### DECEREON
 
 **Building the Future of Intelligence**
 
 <sub>Think Beyond · Build Beyond · Evolve Beyond — Innovate. Build. Evolve.</sub>
 
-<a href="#-about-decereon">
+<a href="#about-decereon">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="./assets/back-to-top-dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/back-to-top-light.svg" />
     <img src="./assets/back-to-top-dark.svg" width="230" alt="Back to top" />
   </picture>
 </a>
-
 </div>
 
 <div align="center">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/wave-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./assets/wave-light.svg" />
-  <img src="./assets/wave-dark.svg" width="100%" height="90" alt="DECEREON animated wave" />
+  <img src="./assets/wave-dark.svg" width="100%" height="64" alt="DECEREON animated wave" />
 </picture>
 </div>

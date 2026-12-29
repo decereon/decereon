@@ -381,7 +381,13 @@ experimentation, and becomes reality through execution.
 
 <sub>Think Beyond · Build Beyond · Evolve Beyond — Innovate. Build. Evolve.</sub>
 
-<sub><a href="#-about-decereon">⬆ Back to top</a></sub>
+<a href="#-about-decereon">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/back-to-top-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/back-to-top-light.svg" />
+    <img src="./assets/back-to-top-dark.svg" width="230" alt="Back to top" />
+  </picture>
+</a>
 
 </div>
 

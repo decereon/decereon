@@ -28,9 +28,24 @@
   <img src="https://img.shields.io/badge/LICENSE-OPEN%20SOURCE-0e1a2b?style=flat-square&labelColor=050a13" alt="License: Open Source" />
 </p>
 
+<p align="center">
+  <a href="#-about-decereon"><strong>About</strong></a> &nbsp;·&nbsp;
+  <a href="#-our-focus"><strong>Focus</strong></a> &nbsp;·&nbsp;
+  <a href="#-vision--mission"><strong>Vision</strong></a> &nbsp;·&nbsp;
+  <a href="#-tech-stack"><strong>Tech Stack</strong></a> &nbsp;·&nbsp;
+  <a href="#-github-analytics"><strong>Analytics</strong></a> &nbsp;·&nbsp;
+  <a href="#-connect-with-decereon"><strong>Connect</strong></a>
+</p>
+
 </div>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## 🌌 About DECEREON
 
@@ -39,6 +54,9 @@ Welcome to **DECEREON** — a technology-driven brand exploring **AI**, **softwa
 Technology is more than a tool — it's the foundation of tomorrow's possibilities.
 
 Our ambition is to contribute to a future where intelligent technology empowers people, transforms industries, and expands the boundaries of human potential.
+
+> **Think Beyond. Build Beyond. Evolve Beyond.**
+> Every DECEREON project starts with one question — *what becomes possible if we refuse to accept today's limits?*
 
 ```yaml
 brand:   DECEREON
@@ -50,7 +68,13 @@ focus:   [AI, Software, Innovation]
 motto:   Innovate · Build · Evolve
 ```
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## 🎯 Our Focus
 
@@ -58,36 +82,42 @@ motto:   Innovate · Build · Evolve
   <tr>
     <td align="center" width="50%">
       <h3>🧠 AI</h3>
-      <p>Intelligent systems &amp; AI solutions</p>
+      <p>Intelligent systems &amp; AI solutions<br /><sub>Machine Learning · LLMs · AI Agents</sub></p>
     </td>
     <td align="center" width="50%">
       <h3>💻 Software</h3>
-      <p>Modern, scalable architecture</p>
+      <p>Modern, scalable architecture<br /><sub>Web · APIs · Cloud Systems</sub></p>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <h3>🚀 Emerging Tech</h3>
-      <p>Technologies shaping tomorrow</p>
+      <p>Technologies shaping tomorrow<br /><sub>Automation · Robotics · Edge AI</sub></p>
     </td>
     <td align="center" width="50%">
       <h3>💡 Innovation</h3>
-      <p>New possibilities through tech</p>
+      <p>New possibilities through tech<br /><sub>Products · Platforms · Experiences</sub></p>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
       <h3>🔬 R&amp;D</h3>
-      <p>Learning &amp; advancing ideas</p>
+      <p>Learning &amp; advancing ideas<br /><sub>Research · Prototypes · Experiments</sub></p>
     </td>
     <td align="center" width="50%">
       <h3>🌐 Open Source</h3>
-      <p>Collaboration &amp; sharing</p>
+      <p>Collaboration &amp; sharing<br /><sub>Community · Knowledge · Code</sub></p>
     </td>
   </tr>
 </table>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## 🔭 Vision · 🎯 Mission
 
@@ -95,16 +125,22 @@ motto:   Innovate · Build · Evolve
   <tr>
     <td align="center" width="50%" valign="top">
       <h3>🔭 Our Vision</h3>
-      <p>Intelligent technology that expands human capabilities and creates endless possibilities.</p>
+      <p>Intelligent technology that expands human capabilities and creates endless possibilities.<br /><sub>Beyond the Limits of Intelligence</sub></p>
     </td>
     <td align="center" width="50%" valign="top">
       <h3>🎯 Our Mission</h3>
-      <p>Innovative technologies that solve meaningful real-world challenges.</p>
+      <p>Innovative technologies that solve meaningful real-world challenges.<br /><sub>Building the Future of Intelligence</sub></p>
     </td>
   </tr>
 </table>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## ✦ Our Philosophy
 
@@ -117,16 +153,36 @@ experimentation, and becomes reality through execution.
 
 </div>
 
-**01 — 💭 Curiosity**  
-Ask better questions and explore new ideas.
+<div align="center">
 
-**02 — 🧪 Experimentation**  
-Learn by building, testing, and improving.
+**💭 Curiosity** &nbsp;➜&nbsp; **🧪 Experimentation** &nbsp;➜&nbsp; **⚡ Execution**
 
-**03 — ⚡ Execution**  
-Turn ideas into real, useful technology.
+</div>
 
----
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top">
+      <strong>01 · Curiosity</strong><br />
+      <sub>Ask better questions and explore new ideas.</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <strong>02 · Experimentation</strong><br />
+      <sub>Learn by building, testing, and improving.</sub>
+    </td>
+    <td align="center" width="33%" valign="top">
+      <strong>03 · Execution</strong><br />
+      <sub>Turn ideas into real, useful technology.</sub>
+    </td>
+  </tr>
+</table>
+
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## 🛠️ Tech Stack
 
@@ -161,7 +217,13 @@ Turn ideas into real, useful technology.
   <img src="https://img.shields.io/badge/Kubernetes-0e1a2b?style=flat-square&logo=kubernetes&logoColor=3b7bff" alt="Kubernetes" />
 </p>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## 📊 GitHub Analytics
 
@@ -188,7 +250,13 @@ Turn ideas into real, useful technology.
 
 </div>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## 📈 Contribution Activity
 
@@ -202,7 +270,13 @@ Turn ideas into real, useful technology.
 
 </div>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 ## 📫 Connect With DECEREON
 
@@ -219,10 +293,20 @@ Turn ideas into real, useful technology.
 
 </div>
 
----
+<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/divider-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="./assets/divider-light.svg" />
+  <img src="./assets/divider-dark.svg" width="100%" height="24" alt="" />
+</picture>
+</div>
 
 <div align="center">
 
-💫 **DECEREON — Building the Future of Intelligence**
+### 💫 DECEREON
+
+**Building the Future of Intelligence**
+
+<sub>Think Beyond · Build Beyond · Evolve Beyond — Innovate. Build. Evolve.</sub>
 
 </div>
